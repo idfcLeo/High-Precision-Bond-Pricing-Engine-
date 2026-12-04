@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
 **Candidate Name:** [Full Name]  
 **Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [URL]  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**GitHub Repository Link:** https://github.com/idfcLeo/High-Precision-Bond-Pricing-Engine-  
+**Target Commit Hash:** `1f5d0d81dd73173d5ab5633bfdc887b6e0f238f5` (core engine snapshot; see `HEAD` for frozen submission)
 
 ## 1. Problem Definition
 Institutional fixed-income platforms need deterministic, auditable valuation across complex term sheets alongside high-throughput risk analytics and market clearing. Naive floating-point pricers introduce rounding drift, mishandle stub/day-count rules, and ignore institutional price elasticity of demand during auctions and block trades.
